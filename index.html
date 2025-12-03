@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Everyday Magazine</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+        }
+
+        header {
+            background-color: #190d75;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #333;
+            padding: 12px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .container {
+            width: 90%;
+            margin: auto;
+            padding: 20px 0;
+        }
+
+        .featured {
+            background: white;
+            padding: 20px;
+            margin-bottom: 25px;
+            border-left: 5px solid #0077ff;
+        }
+
+        .featured img {
+            width: 100%;
+            border-radius: 5px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .article {
+            background: white;
+            padding: 15px;
+            border-radius: 5px;
+        }
+
+        .article img {
+            width: 100%;
+            border-radius: 5px;
+        }
+
+        h2.section-title {
+            color: #0077ff;
+            border-left: 4px solid #0077ff;
+            padding-left: 10px;
+            margin-top: 40px;
+        }
+
+        /* Subscription */
+        .subscribe {
+            background: #ffffff;
+            padding: 20px;
+            margin-top: 40px;
+            border: 2px solid #0077ff;
+            text-align: center;
+        }
+
+        input {
+            padding: 10px;
+            width: 60%;
+            margin-top: 10px;
+        }
+
+        button {
+            padding: 10px 20px;
+            background: #0077ff;
+            color: white;
+            border: none;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+        button:hover {
+            background: #005fcc;
+        }
+
+        footer {
+            background: #1a1a1a;
+            color: white;
+            padding: 15px;
+            text-align: center;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Everyday Magazine</h1>
+    <p>Your source for daily news, trends, and analysis</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">World</a>
+    <a href="#">Tech</a>
+    <a href="#">Lifestyle</a>
+    <a href="#">Sports</a>
+    <a href="#">Business</a>
+    <a href="#">Entertainment</a>
+</nav>
+
+<div class="container">
+
+    <!-- Featured Article -->
+    <div class="featured">
+        <h2>🌟 Featured Article</h2>
+        
+        <h3>Breaking: Major Tech Breakthrough Revolutionizes AI</h3>
+        <p>
+            Scientists unveil a groundbreaking AI model capable of learning at unprecedented speed,
+            opening new possibilities across industries...
+        </p>
+    </div>
+
+    <!-- Latest News Section -->
+    <h2 class="section-title">Latest News</h2>
+    <div class="grid">
+        <div class="article">
+            
+            <h3>Global Markets Show Strong Recovery</h3>
+            <p>Stock markets rebound after economic stimulus announcement.</p>
+        </div>
+
+        <div class="article">
+            
+            <h3>New Smartphone Launches with Unique Features</h3>
+            <p>A leading tech firm reveals its most advanced device yet.</p>
+        </div>
+
+        <div class="article">
+            
+            <h3>Sports Championship Ends in Dramatic Finish</h3>
+            <p>An unbelievable comeback leaves fans stunned worldwide.</p>
+        </div>
+    </div>
+
+    <!-- Topic Sections -->
+    <h2 class="section-title">Technology</h2>
+    <div class="article">
+        <h3>AI in Healthcare: What’s Next?</h3>
+        <p>The rise of AI is transforming patient care faster than expected.</p>
+    </div>
+
+    <h2 class="section-title">Lifestyle</h2>
+    <div class="article">
+        <h3>5 Morning Habits for a Productive Day</h3>
+        <p>Experts share their tips for building strong routines.</p>
+    </div>
+
+    <h2 class="section-title">Sports</
+       <div class="article">
+        <h3>Star Player Transfers to New Club</h3>
+        <p>Fans react worldwide to the surprising move.</p>
+    </div>
+
+    <!-- Subscription Box -->
+    <div class="subscribe">
+        <h2>Subscribe to Our Newsletter</h2>
+        <p>Get weekly updates delivered straight to your inbox.</p>
+        <input type="email" placeholder="Enter your email">
+        <br>
+        <button>Subscribe</button>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2025 Everyday Magazine | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
